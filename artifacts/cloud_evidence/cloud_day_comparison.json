@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "scope": "One complete source day, every file",
+  "source_date": "2015-02-15",
+  "impressions": 195841983,
+  "clicks": 6286525,
+  "file_count": 250,
+  "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "engines": [
+    "Distributed Spark raw Parquet",
+    "DuckDB over independently decoded raw labels"
+  ]
+}

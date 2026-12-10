@@ -1,0 +1,76 @@
+{
+  "started_utc": "2026-11-04T05:32:38.494488+00:00",
+  "cluster": "ctr-full-1104",
+  "steps": [
+    {
+      "step": "two-date optimized pilot",
+      "job_id": "f7654fd2f20c4cc18800e5f98260c2ef",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T05:32:42.407285+00:00"
+    },
+    {
+      "step": "adopt existing source chunk",
+      "job_id": "7785813795e54715a3bbeeb5c1948845",
+      "state": "ERROR",
+      "finished_utc": "2026-11-04T05:32:44.139249+00:00"
+    },
+    {
+      "step": "full-source batch dates 1-6 (attempt 1)",
+      "job_id": "62d5651467674c86826259eee5e6c3bf",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T05:57:07.607031+00:00"
+    },
+    {
+      "step": "full-source batch dates 7-12 (attempt 1)",
+      "job_id": "4cc3f427cacd45b09cb6397ee6615ddb",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T07:07:22.953614+00:00"
+    },
+    {
+      "step": "full-source batch dates 13-18 (attempt 1)",
+      "job_id": "be6955e239ae4a378c3c30a8790575f0",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T08:16:06.012918+00:00"
+    },
+    {
+      "step": "full-source batch dates 19-24 (attempt 1)",
+      "job_id": "5164893547594ec9899aafaab45f5508",
+      "state": "ERROR",
+      "finished_utc": "2026-11-04T08:36:49.754978+00:00"
+    },
+    {
+      "step": "full-source batch dates 19-24 (attempt 2)",
+      "job_id": "6b4ea87ba1fb47889cad416195c93358",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T09:20:24.893634+00:00"
+    },
+    {
+      "step": "all-24-date structured streaming replay (attempt 1)",
+      "job_id": "1d8d1724e3d545329cf36102cdb3512b",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T10:37:57.578743+00:00"
+    },
+    {
+      "step": "chronological sampled model study (attempt 1)",
+      "job_id": "685e4b46f6694c2fa448625a138cb28f",
+      "state": "DONE",
+      "finished_utc": "2026-11-04T10:48:52.303962+00:00"
+    }
+  ],
+  "controller_execution": "ctr-final-controller-1104-vg4zp",
+  "active_job": "685e4b46f6694c2fa448625a138cb28f",
+  "active_step": "chronological sampled model study (attempt 1)",
+  "pilot_full_profile_matches_baseline": true,
+  "resuming_after_previous_failure": "7785813795e54715a3bbeeb5c1948845",
+  "phase_failures": [
+    {
+      "phase": "full-source batch dates 19-24",
+      "attempt": 1,
+      "error": "full-source batch dates 19-24 (attempt 1) failed: {'details': \"Job failed with message [ValueError: Source size differs from pinned metadata]. Additional details can be found at:\\nhttps://console.cloud.google.com/dataproc/jobs/5164893547594ec9899aafaab45f5508?project=adsp32030-a1-510619&region=us-central1\\ngcloud dataproc jobs wait '5164893547594ec9899aafaab45f5508' --region 'us-central1' --project 'adsp32030-a1-510619'\\nhttps://console.cloud.google.com/storage/browser/adsp32030-a1-510619-ctr-final/google-cloud-dataproc-metainfo/5ea1018f-8f45-4b85-8ad6-243f54c87461/jobs/5164893547594ec9899aafaab45f5508/\\ngs://adsp32030-a1-510619-ctr-final/google-cloud-dataproc-metainfo/5ea1018f-8f45-4b85-8ad6-243f54c87461/jobs/5164893547594ec9899aafaab45f5508/driveroutput.*\", 'state': 'ERROR', 'stateStartTime': '2026-11-04T08:36:36.150002Z'}"
+    }
+  ],
+  "io_pending": {},
+  "atlas_serving_pending": true,
+  "completed": true,
+  "finished_utc": "2026-11-04T10:50:07.273308+00:00"
+}

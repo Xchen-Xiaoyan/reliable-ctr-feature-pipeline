@@ -1,0 +1,28 @@
+{
+  "service": "ctr-final-demo",
+  "url": "https://ctr-final-demo-fzm3nvxy2q-uc.a.run.app",
+  "region": "us-central1",
+  "image": "us-central1-docker.pkg.dev/adsp32030-a1-510619/ctr-final-controller/final-app@sha256:30612414e2b84b922f8ded2e17ea53c9017ff98b97c1cd841591d2f390f574d9",
+  "service_identity": "ctr-final-demo@adsp32030-a1-510619.iam.gserviceaccount.com",
+  "min_instances": 0,
+  "max_instances": 2,
+  "authentication_required": true,
+  "secret_store": "Secret Manager",
+  "static_egress_ip": "35.253.121.174",
+  "atlas_cloud_query_verified": true,
+  "cloud_publisher_execution": "ctr-final-serving-zznph",
+  "atlas_rule_cidr": "35.253.121.174/32",
+  "atlas_rule_expires_utc": "2026-12-11T04:55:45Z",
+  "live_ui_checks": [
+    {
+      "query": "daily totals",
+      "rows": 24,
+      "matches_duckdb": true
+    },
+    {
+      "query": "historical C9 through 2015-03-07",
+      "rows": 55,
+      "matches_duckdb": true
+    }
+  ]
+}

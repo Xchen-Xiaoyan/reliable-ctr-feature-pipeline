@@ -1,0 +1,75 @@
+{
+  "scope": "development_shards",
+  "max_rows_per_day": 10000,
+  "training_rows": 20000,
+  "train_rate": 0.0307,
+  "train_days": [
+    "2015-02-15",
+    "2015-02-16"
+  ],
+  "validation_days": [
+    "2015-02-17"
+  ],
+  "test_days": [
+    "2015-02-18"
+  ],
+  "metrics": [
+    {
+      "model": "constant_train_rate",
+      "split": "validation",
+      "rows": 10000,
+      "clicks": 300.0,
+      "log_loss": 0.1347504626907441,
+      "auc": 0.5
+    },
+    {
+      "model": "constant_train_rate",
+      "split": "test",
+      "rows": 10000,
+      "clicks": 323.0,
+      "log_loss": 0.14269077915662623,
+      "auc": 0.5
+    },
+    {
+      "model": "logistic_regression",
+      "split": "validation",
+      "fit_seconds": 7.036042608999992,
+      "rows": 10000,
+      "clicks": 300.0,
+      "log_loss": 0.18275093742558166,
+      "auc": 0.6002233676975942
+    },
+    {
+      "model": "logistic_regression",
+      "split": "test",
+      "fit_seconds": 7.036042608999992,
+      "rows": 10000,
+      "clicks": 323.0,
+      "log_loss": 0.19540593919586383,
+      "auc": 0.5877568368519912
+    },
+    {
+      "model": "logistic_regression_prior_ctr",
+      "split": "validation",
+      "fit_seconds": 3.117869359999986,
+      "rows": 10000,
+      "clicks": 300.0,
+      "log_loss": 0.1817231851899716,
+      "auc": 0.6021010309278352
+    },
+    {
+      "model": "logistic_regression_prior_ctr",
+      "split": "test",
+      "fit_seconds": 3.117869359999986,
+      "rows": 10000,
+      "clicks": 323.0,
+      "log_loss": 0.1942476916222259,
+      "auc": 0.5893632119311342
+    }
+  ],
+  "historical_features": "Prior dates only; predict day, reveal labels after day, update for next day (walk-forward)",
+  "cold_start_prior": 0.03,
+  "alpha": 50,
+  "elapsed_seconds": 54.15659662499996,
+  "warning": "Nonrandom development shards and optional prefix limits; results are not full-dataset performance."
+}

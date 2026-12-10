@@ -1,0 +1,19 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "coverage": [
+    "download byte cap before network",
+    "idempotent aggregate key",
+    "prior-day features exclude same-day labels",
+    "whole-file JSON manifest read and selected feature aggregation",
+    "Spark event input-byte metrics including retries",
+    "older image SDK transfer-checksum compatibility",
+    "full-input observation before Bernoulli sampling",
+    "compact feature keys match reference serialization",
+    "full-aggregate historical features retain reappearing keys and exclude same-day labels",
+    "transient source transfer reset retries without duplicate upload",
+    "incomplete Spark event logs explicitly labeled as lower bounds"
+  ],
+  "environment": "Ubuntu-24.04 / Java 17 / PySpark 3.5.7",
+  "latest_run_seconds": 53.29
+}

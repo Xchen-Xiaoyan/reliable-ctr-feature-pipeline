@@ -1,0 +1,22 @@
+{
+  "task_attempts": 780,
+  "input_bytes": 15129042220,
+  "input_records": 783367933,
+  "shuffle_read_bytes": 5741730,
+  "shuffle_write_bytes": 5741730,
+  "executor_run_time_ms": 6458349,
+  "memory_spill_bytes": 0,
+  "disk_spill_bytes": 0,
+  "application_id": "application_1793738789493_0001",
+  "executor_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "stages": 12,
+  "application_end_seen": true,
+  "definition": "Sum over all task attempts, including retries; task-reported input bytes are not billed network traffic"
+}

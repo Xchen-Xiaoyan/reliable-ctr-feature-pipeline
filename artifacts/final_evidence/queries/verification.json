@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "queries": [
+    {
+      "query": "atlas_daily_totals",
+      "rows": 24,
+      "matches_duckdb": true,
+      "elapsed_seconds": 0.02623172699999987
+    },
+    {
+      "query": "atlas_historical_lookup",
+      "rows": 55,
+      "matches_duckdb": true,
+      "elapsed_seconds": 0.029936521999999854
+    }
+  ]
+}

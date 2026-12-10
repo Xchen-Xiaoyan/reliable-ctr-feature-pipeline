@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "concentration_totals_equal_source": true,
+  "shares_sum_to_one": true,
+  "missingness_date_columns": 936,
+  "first_date_has_no_prior_labels": true
+}

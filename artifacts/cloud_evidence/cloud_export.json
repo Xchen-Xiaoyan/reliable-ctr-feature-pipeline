@@ -1,0 +1,302 @@
+{
+  "exported_utc": "2026-11-04T00:23:55.564257+00:00",
+  "analytical_summary": {
+    "scope": "complete_source_days",
+    "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+    "day": "2015-02-15",
+    "source_file_count": 250,
+    "spark_input_file_count": 250,
+    "declared_compressed_input_bytes": 12237485590,
+    "profile": {
+      "impressions": 195841983,
+      "clicks": 6286525,
+      "invalid_labels": 0,
+      "integer_feature_1__missing": 36262475,
+      "integer_feature_2__missing": 19961031,
+      "integer_feature_3__missing": 47112190,
+      "integer_feature_4__missing": 68867846,
+      "integer_feature_5__missing": 82882348,
+      "integer_feature_6__missing": 16765815,
+      "integer_feature_7__missing": 5721757,
+      "integer_feature_8__missing": 0,
+      "integer_feature_9__missing": 0,
+      "integer_feature_10__missing": 16765815,
+      "integer_feature_11__missing": 82882348,
+      "integer_feature_12__missing": 3859938,
+      "integer_feature_13__missing": 47112190,
+      "categorical_feature_1__missing": 7639254,
+      "categorical_feature_2__missing": 0,
+      "categorical_feature_3__missing": 0,
+      "categorical_feature_4__missing": 0,
+      "categorical_feature_5__missing": 0,
+      "categorical_feature_6__missing": 0,
+      "categorical_feature_7__missing": 0,
+      "categorical_feature_8__missing": 0,
+      "categorical_feature_9__missing": 0,
+      "categorical_feature_10__missing": 7639254,
+      "categorical_feature_11__missing": 7639254,
+      "categorical_feature_12__missing": 0,
+      "categorical_feature_13__missing": 0,
+      "categorical_feature_14__missing": 67027948,
+      "categorical_feature_15__missing": 0,
+      "categorical_feature_16__missing": 67027948,
+      "categorical_feature_17__missing": 67027948,
+      "categorical_feature_18__missing": 0,
+      "categorical_feature_19__missing": 0,
+      "categorical_feature_20__missing": 7639254,
+      "categorical_feature_21__missing": 7639254,
+      "categorical_feature_22__missing": 7639254,
+      "categorical_feature_23__missing": 67027948,
+      "categorical_feature_24__missing": 0,
+      "categorical_feature_25__missing": 0,
+      "categorical_feature_26__missing": 0,
+      "categorical_feature_1__approx_distinct": 17744213,
+      "categorical_feature_2__approx_distinct": 28851,
+      "categorical_feature_3__approx_distinct": 15014,
+      "categorical_feature_4__approx_distinct": 7027,
+      "categorical_feature_5__approx_distinct": 19070,
+      "categorical_feature_6__approx_distinct": 3,
+      "categorical_feature_7__approx_distinct": 6464,
+      "categorical_feature_8__approx_distinct": 1304,
+      "categorical_feature_9__approx_distinct": 65,
+      "categorical_feature_10__approx_distinct": 11291177,
+      "categorical_feature_11__approx_distinct": 618598,
+      "categorical_feature_12__approx_distinct": 199370,
+      "categorical_feature_13__approx_distinct": 10,
+      "categorical_feature_14__approx_distinct": 2196,
+      "categorical_feature_15__approx_distinct": 9603,
+      "categorical_feature_16__approx_distinct": 68,
+      "categorical_feature_17__approx_distinct": 3,
+      "categorical_feature_18__approx_distinct": 932,
+      "categorical_feature_19__approx_distinct": 14,
+      "categorical_feature_20__approx_distinct": 21043221,
+      "categorical_feature_21__approx_distinct": 4414379,
+      "categorical_feature_22__approx_distinct": 15126697,
+      "categorical_feature_23__approx_distinct": 293108,
+      "categorical_feature_24__approx_distinct": 10517,
+      "categorical_feature_25__approx_distinct": 89,
+      "categorical_feature_26__approx_distinct": 32
+    },
+    "quantiles": {
+      "integer_feature_1": [
+        1.0,
+        8.0,
+        95.0,
+        65535.0
+      ],
+      "integer_feature_2": [
+        1.0,
+        195.0,
+        1576.0,
+        8000.0
+      ],
+      "integer_feature_3": [
+        0.0,
+        4.0,
+        25.0,
+        2330.0
+      ],
+      "integer_feature_4": [
+        0.0,
+        34.0,
+        449.0,
+        746810.0
+      ],
+      "integer_feature_5": [
+        1.0,
+        6.0,
+        79.0,
+        8000.0
+      ],
+      "integer_feature_6": [
+        0.0,
+        0.0,
+        8.0,
+        57199.0
+      ],
+      "integer_feature_7": [
+        0.0,
+        0.0,
+        1.0,
+        5277.0
+      ],
+      "integer_feature_8": [
+        -1.0,
+        6.0,
+        529.0,
+        225635.0
+      ],
+      "integer_feature_9": [
+        0.0,
+        5.0,
+        38.0,
+        3565.0
+      ],
+      "integer_feature_10": [
+        0.0,
+        0.0,
+        1.0,
+        14.0
+      ],
+      "integer_feature_11": [
+        1.0,
+        2.0,
+        14.0,
+        310.0
+      ],
+      "integer_feature_12": [
+        0.0,
+        2995.0,
+        77663.0,
+        25304793.0
+      ],
+      "integer_feature_13": [
+        0.0,
+        5.0,
+        32.0,
+        21836.0
+      ]
+    },
+    "quantile_rank_error": 0.01,
+    "serving_features": [
+      "categorical_feature_6",
+      "categorical_feature_9",
+      "categorical_feature_13"
+    ],
+    "master": "yarn",
+    "application_id": "application_1793738789493_0001",
+    "spark_version": "3.5.3",
+    "started_utc": "2026-11-03T20:49:25.741300+00:00",
+    "profile_elapsed_seconds": 764.384237688,
+    "elapsed_seconds": 1678.048869524,
+    "scale_out": true,
+    "physical_input_bytes": "Extract Task Metrics/Input Metrics/Bytes Read from uncompressed Spark event log after job completion",
+    "cost": "Pending cloud usage report; compute estimate is not a settled bill"
+  },
+  "independent_counts": {
+    "engine": "DuckDB over PyArrow-decoded source label columns",
+    "scope": "complete_source_days",
+    "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+    "days": [
+      "2015-02-15"
+    ],
+    "file_count": 250,
+    "impressions": 195841983,
+    "clicks": 6286525,
+    "elapsed_seconds": 26.39664542,
+    "checks": "Every staged file, not a sample; no Spark-derived inputs"
+  },
+  "io_metrics": {
+    "task_attempts": 780,
+    "input_bytes": 15129042220,
+    "input_records": 783367933,
+    "shuffle_read_bytes": 5741730,
+    "shuffle_write_bytes": 5741730,
+    "executor_run_time_ms": 6458349,
+    "memory_spill_bytes": 0,
+    "disk_spill_bytes": 0,
+    "application_id": "application_1793738789493_0001",
+    "executor_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "stages": 12,
+    "application_end_seen": true,
+    "definition": "Sum over all task attempts, including retries; task-reported input bytes are not billed network traffic"
+  },
+  "successful_ingress": {
+    "elapsed_seconds": 92.140477049,
+    "reused_files": 25,
+    "new_source_bytes": 10943839275,
+    "complete_source_bytes": 12237485590
+  },
+  "comparison": {
+    "passed": true,
+    "scope": "One complete source day, every file",
+    "source_date": "2015-02-15",
+    "impressions": 195841983,
+    "clicks": 6286525,
+    "file_count": 250,
+    "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+    "engines": [
+      "Distributed Spark raw Parquet",
+      "DuckDB over independently decoded raw labels"
+    ]
+  },
+  "resource_attempts": [
+    {
+      "attempt": "cloud_attempt1",
+      "cluster_uuid": "903c9aa7-c848-4e19-abed-6545e52431c9",
+      "cluster_name": "ctr-day-bench-1104",
+      "master_machine": "n2-standard-2",
+      "worker_machine": "n2-standard-2",
+      "workers": 2,
+      "state_history": [
+        {
+          "state": "CREATING",
+          "stateStartTime": "2026-11-03T20:07:30.692151Z"
+        }
+      ],
+      "auto_delete_time": "2026-11-03T21:07:30.692151Z",
+      "idle_delete_ttl": "900s",
+      "cleanup_command_reported_deleted": true
+    },
+    {
+      "attempt": "cloud_attempt2",
+      "cluster_uuid": "8acb964a-d719-4d66-886a-f4fcca872af8",
+      "cluster_name": "ctr-day-bench-1104",
+      "master_machine": "n2-standard-2",
+      "worker_machine": "n2-standard-2",
+      "workers": 2,
+      "state_history": [
+        {
+          "state": "CREATING",
+          "stateStartTime": "2026-11-03T20:17:01.321684Z"
+        }
+      ],
+      "auto_delete_time": "2026-11-03T21:17:01.321684Z",
+      "idle_delete_ttl": "900s",
+      "cleanup_command_reported_deleted": true
+    },
+    {
+      "attempt": "cloud_attempt3",
+      "cluster_uuid": "9e69d154-68ec-4123-ba31-dd799bb29d3f",
+      "cluster_name": "ctr-day-bench-1104",
+      "master_machine": "n2-standard-4",
+      "worker_machine": "n2-standard-2",
+      "workers": 2,
+      "state_history": [
+        {
+          "state": "CREATING",
+          "stateStartTime": "2026-11-03T20:31:23.714031Z"
+        }
+      ],
+      "auto_delete_time": "2026-11-03T21:31:23.714031Z",
+      "idle_delete_ttl": "900s",
+      "cleanup_command_reported_deleted": true
+    },
+    {
+      "attempt": "cloud",
+      "cluster_uuid": "045ff4d9-7ef9-4f53-adfb-a2a94a482793",
+      "cluster_name": "ctr-day-bench-1104",
+      "master_machine": "n2-standard-4",
+      "worker_machine": "n2-standard-2",
+      "workers": 2,
+      "state_history": [
+        {
+          "state": "CREATING",
+          "stateStartTime": "2026-11-03T20:44:53.622527Z"
+        }
+      ],
+      "auto_delete_time": "2026-11-03T21:44:53.622527Z",
+      "idle_delete_ttl": "900s",
+      "cleanup_command_reported_deleted": true
+    }
+  ],
+  "cleanup_verified": true,
+  "cost_status": "Resource usage measured; settled cost awaits delayed Google Cloud Billing report"
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "daily_match": true,
+  "feature_mismatches": 0,
+  "impressions": 3784062,
+  "committed_batches": 4,
+  "scope": "development_shards",
+  "atlas_verified": false
+}

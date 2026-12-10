@@ -1,0 +1,35 @@
+{
+  "engine": "Spark",
+  "version": "3.5.7",
+  "master": "local[2]",
+  "scope": "development_shards",
+  "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "impressions": 3784062,
+  "clicks": 121069,
+  "days": [
+    {
+      "day": "2015-02-15",
+      "impressions": 1529035,
+      "clicks": 49044
+    },
+    {
+      "day": "2015-02-16",
+      "impressions": 779230,
+      "clicks": 24803
+    },
+    {
+      "day": "2015-02-17",
+      "impressions": 769126,
+      "clicks": 24824
+    },
+    {
+      "day": "2015-02-18",
+      "impressions": 706671,
+      "clicks": 22398
+    }
+  ],
+  "declared_compressed_input_bytes": 238236260,
+  "physical_bytes_scanned": null,
+  "elapsed_seconds": 14.241670134000003,
+  "scale_out_verified": false
+}

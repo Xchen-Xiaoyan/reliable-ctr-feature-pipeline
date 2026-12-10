@@ -1,0 +1,200 @@
+{
+  "rows": 3784062,
+  "columns": [
+    {
+      "column": "integer_feature_1",
+      "missing": 703453,
+      "missing_rate": 0.18589890969016892
+    },
+    {
+      "column": "integer_feature_2",
+      "missing": 360009,
+      "missing_rate": 0.09513824033538562
+    },
+    {
+      "column": "integer_feature_3",
+      "missing": 918390,
+      "missing_rate": 0.2426995117944685
+    },
+    {
+      "column": "integer_feature_4",
+      "missing": 1353850,
+      "missing_rate": 0.3577769074608186
+    },
+    {
+      "column": "integer_feature_5",
+      "missing": 1556193,
+      "missing_rate": 0.4112493399949578
+    },
+    {
+      "column": "integer_feature_6",
+      "missing": 315723,
+      "missing_rate": 0.08343494371920968
+    },
+    {
+      "column": "integer_feature_7",
+      "missing": 115310,
+      "missing_rate": 0.030472545111575867
+    },
+    {
+      "column": "integer_feature_8",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "integer_feature_9",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "integer_feature_10",
+      "missing": 315723,
+      "missing_rate": 0.08343494371920968
+    },
+    {
+      "column": "integer_feature_11",
+      "missing": 1556193,
+      "missing_rate": 0.4112493399949578
+    },
+    {
+      "column": "integer_feature_12",
+      "missing": 88199,
+      "missing_rate": 0.02330802190873194
+    },
+    {
+      "column": "integer_feature_13",
+      "missing": 918390,
+      "missing_rate": 0.2426995117944685
+    },
+    {
+      "column": "categorical_feature_1",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_2",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_3",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_4",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_5",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_6",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_7",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_8",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_9",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_10",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_11",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_12",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_13",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_14",
+      "missing": 1307674,
+      "missing_rate": 0.3455741475694637
+    },
+    {
+      "column": "categorical_feature_15",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_16",
+      "missing": 1307674,
+      "missing_rate": 0.3455741475694637
+    },
+    {
+      "column": "categorical_feature_17",
+      "missing": 1307674,
+      "missing_rate": 0.3455741475694637
+    },
+    {
+      "column": "categorical_feature_18",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_19",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_20",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_21",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_22",
+      "missing": 152269,
+      "missing_rate": 0.04023956267101332
+    },
+    {
+      "column": "categorical_feature_23",
+      "missing": 1307674,
+      "missing_rate": 0.3455741475694637
+    },
+    {
+      "column": "categorical_feature_24",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_25",
+      "missing": 0,
+      "missing_rate": 0.0
+    },
+    {
+      "column": "categorical_feature_26",
+      "missing": 0,
+      "missing_rate": 0.0
+    }
+  ]
+}

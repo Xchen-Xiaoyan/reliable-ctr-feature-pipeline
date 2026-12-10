@@ -1,0 +1,106 @@
+[
+  {
+    "column": "categorical_feature_1",
+    "approx_distinct": 784258
+  },
+  {
+    "column": "categorical_feature_2",
+    "approx_distinct": 20258
+  },
+  {
+    "column": "categorical_feature_3",
+    "approx_distinct": 15206
+  },
+  {
+    "column": "categorical_feature_4",
+    "approx_distinct": 7205
+  },
+  {
+    "column": "categorical_feature_5",
+    "approx_distinct": 18361
+  },
+  {
+    "column": "categorical_feature_6",
+    "approx_distinct": 3
+  },
+  {
+    "column": "categorical_feature_7",
+    "approx_distinct": 6449
+  },
+  {
+    "column": "categorical_feature_8",
+    "approx_distinct": 1309
+  },
+  {
+    "column": "categorical_feature_9",
+    "approx_distinct": 51
+  },
+  {
+    "column": "categorical_feature_10",
+    "approx_distinct": 579497
+  },
+  {
+    "column": "categorical_feature_11",
+    "approx_distinct": 97593
+  },
+  {
+    "column": "categorical_feature_12",
+    "approx_distinct": 85175
+  },
+  {
+    "column": "categorical_feature_13",
+    "approx_distinct": 10
+  },
+  {
+    "column": "categorical_feature_14",
+    "approx_distinct": 2086
+  },
+  {
+    "column": "categorical_feature_15",
+    "approx_distinct": 8077
+  },
+  {
+    "column": "categorical_feature_16",
+    "approx_distinct": 61
+  },
+  {
+    "column": "categorical_feature_17",
+    "approx_distinct": 3
+  },
+  {
+    "column": "categorical_feature_18",
+    "approx_distinct": 954
+  },
+  {
+    "column": "categorical_feature_19",
+    "approx_distinct": 14
+  },
+  {
+    "column": "categorical_feature_20",
+    "approx_distinct": 841930
+  },
+  {
+    "column": "categorical_feature_21",
+    "approx_distinct": 306645
+  },
+  {
+    "column": "categorical_feature_22",
+    "approx_distinct": 714044
+  },
+  {
+    "column": "categorical_feature_23",
+    "approx_distinct": 80176
+  },
+  {
+    "column": "categorical_feature_24",
+    "approx_distinct": 9409
+  },
+  {
+    "column": "categorical_feature_25",
+    "approx_distinct": 74
+  },
+  {
+    "column": "categorical_feature_26",
+    "approx_distinct": 34
+  }
+]

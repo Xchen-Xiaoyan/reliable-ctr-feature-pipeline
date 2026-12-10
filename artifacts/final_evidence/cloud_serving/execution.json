@@ -1,0 +1,121 @@
+{
+  "apiVersion": "run.googleapis.com/v1",
+  "kind": "Execution",
+  "metadata": {
+    "annotations": {
+      "run.googleapis.com/client-name": "gcloud",
+      "run.googleapis.com/client-version": "592.0.0",
+      "run.googleapis.com/execution-environment": "gen2",
+      "run.googleapis.com/network-interfaces": "[{\"network\": \"ctr-final-demo-net\", \"subnetwork\": \"ctr-final-demo-subnet\"}]",
+      "run.googleapis.com/operation-id": "73f9a376-d4e1-4ff4-95fe-e90ad45053b5",
+      "run.googleapis.com/vpc-access-egress": "all-traffic"
+    },
+    "creationTimestamp": "2026-12-04T05:00:33.987466Z",
+    "generation": 1,
+    "labels": {
+      "client.knative.dev/nonce": "cuh_mom_gor",
+      "cloud.googleapis.com/location": "us-central1",
+      "purpose": "ctr-final-demo",
+      "run.googleapis.com/job": "ctr-final-serving",
+      "run.googleapis.com/jobGeneration": "2",
+      "run.googleapis.com/jobResourceVersion": "1796360431668206",
+      "run.googleapis.com/jobUid": "1ac17b55-bb78-481f-b339-6b3f43aebb9e"
+    },
+    "name": "ctr-final-serving-zznph",
+    "namespace": "708232495504",
+    "ownerReferences": [
+      {
+        "apiVersion": "serving.knative.dev/v1",
+        "blockOwnerDeletion": true,
+        "controller": true,
+        "kind": "Job",
+        "name": "ctr-final-serving",
+        "uid": "1ac17b55-bb78-481f-b339-6b3f43aebb9e"
+      }
+    ],
+    "resourceVersion": "AAZhx8XRw0o",
+    "selfLink": "/apis/run.googleapis.com/v1/namespaces/708232495504/executions/ctr-final-serving-zznph",
+    "uid": "df0626a4-2d90-438e-9732-68fb939510ab"
+  },
+  "spec": {
+    "parallelism": 1,
+    "taskCount": 1,
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "args": [
+              "cloud_publish.py"
+            ],
+            "command": [
+              "python"
+            ],
+            "env": [
+              {
+                "name": "CTR_USE_ADC",
+                "value": "1"
+              },
+              {
+                "name": "CTR_MONGODB_DATABASE",
+                "value": "ctr_final_full"
+              },
+              {
+                "name": "CTR_MONGODB_URI",
+                "valueFrom": {
+                  "secretKeyRef": {
+                    "key": "latest",
+                    "name": "ctr-final-atlas-uri"
+                  }
+                }
+              }
+            ],
+            "image": "us-central1-docker.pkg.dev/adsp32030-a1-510619/ctr-final-controller/final-app@sha256:30612414e2b84b922f8ded2e17ea53c9017ff98b97c1cd841591d2f390f574d9",
+            "resources": {
+              "limits": {
+                "cpu": "1",
+                "memory": "1Gi"
+              }
+            }
+          }
+        ],
+        "maxRetries": 0,
+        "sandboxes": {},
+        "serviceAccountName": "ctr-final-demo@adsp32030-a1-510619.iam.gserviceaccount.com",
+        "timeoutSeconds": "600"
+      }
+    }
+  },
+  "status": {
+    "completionTime": "2026-12-04T05:01:45.339704Z",
+    "conditions": [
+      {
+        "lastTransitionTime": "2026-12-04T05:01:45.339704Z",
+        "message": "Execution completed successfully in 53.81s.",
+        "status": "True",
+        "type": "Completed"
+      },
+      {
+        "lastTransitionTime": "2026-12-04T05:00:35.103034Z",
+        "message": "Provisioned imported containers.",
+        "status": "True",
+        "type": "ResourcesAvailable"
+      },
+      {
+        "lastTransitionTime": "2026-12-04T05:01:02.067246Z",
+        "message": "Started deployed execution in 26.96s.",
+        "status": "True",
+        "type": "Started"
+      },
+      {
+        "lastTransitionTime": "2026-12-04T05:00:34.862599Z",
+        "message": "Imported container image.",
+        "status": "True",
+        "type": "ContainerReady"
+      }
+    ],
+    "logUri": "https://console.cloud.google.com/logs/viewer?project=adsp32030-a1-510619&advancedFilter=resource.type%3D%22cloud_run_job%22%0Aresource.labels.job_name%3D%22ctr-final-serving%22%0Aresource.labels.location%3D%22us-central1%22%0Alabels.%22run.googleapis.com/execution_name%22%3D%22ctr-final-serving-zznph%22",
+    "observedGeneration": 1,
+    "startTime": "2026-12-04T05:00:51.529400Z",
+    "succeededCount": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "engine": "DuckDB over PyArrow-decoded source label columns",
+  "scope": "complete_source_days",
+  "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "days": [
+    "2015-02-15"
+  ],
+  "file_count": 250,
+  "impressions": 195841983,
+  "clicks": 6286525,
+  "elapsed_seconds": 26.39664542,
+  "checks": "Every staged file, not a sample; no Spark-derived inputs"
+}

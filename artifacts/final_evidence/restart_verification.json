@@ -1,0 +1,1 @@
+{"passed": true, "run_id": "b9035f456d9277fe0449", "committed_batches_before": 24, "committed_batches_after": 24, "verified_days": 24, "progress": null, "check": "Actual query restart from completed checkpoint; no new input publication or batch commits"}

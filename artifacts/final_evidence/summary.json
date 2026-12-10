@@ -1,0 +1,122 @@
+{
+  "dates": 24,
+  "files": 6027,
+  "impressions": 4373472329,
+  "clicks": 144639106,
+  "source_bytes": 275914326123,
+  "released_sample_ctr": 0.03307191520131829,
+  "daily_ctr_min": {
+    "day": "2015-02-21",
+    "impressions": 204846845,
+    "clicks": 6482725,
+    "sample_ctr": 0.031646691946854245,
+    "ctr_change": -0.0022013030404335887,
+    "prior_7_day_sample_ctr": 0.03260212461524083,
+    "prior_7_day_impressions": 1097977062.0
+  },
+  "daily_ctr_max": {
+    "day": "2015-03-05",
+    "impressions": 142061091,
+    "clicks": 5016295,
+    "sample_ctr": 0.03531082976126095,
+    "ctr_change": 0.001967530454520812,
+    "prior_7_day_sample_ctr": 0.033328089583318905,
+    "prior_7_day_impressions": 1239411995.0
+  },
+  "daily_volume_min": 142061091,
+  "daily_volume_max": 204846845,
+  "largest_distribution_change": {
+    "day": "2015-03-10",
+    "feature": "categorical_feature_9",
+    "total_variation_distance": 0.16036651143257727
+  },
+  "largest_values": [
+    {
+      "feature": "categorical_feature_13",
+      "value_key": "\"a77a4a56\"",
+      "impressions": 1654152842,
+      "clicks": 71067195,
+      "traffic_share": 0.3782241472139882,
+      "volume_rank": 1,
+      "cumulative_traffic_share": 0.3782241472139882
+    },
+    {
+      "feature": "categorical_feature_6",
+      "value_key": "\"6fcd6dcb\"",
+      "impressions": 3801296919,
+      "clicks": 134030205,
+      "traffic_share": 0.8691713661463067,
+      "volume_rank": 1,
+      "cumulative_traffic_share": 0.8691713661463067
+    },
+    {
+      "feature": "categorical_feature_9",
+      "value_key": "\"2e4e821f\"",
+      "impressions": 2043160361,
+      "clicks": 65215452,
+      "traffic_share": 0.46717121026513303,
+      "volume_rank": 1,
+      "cumulative_traffic_share": 0.46717121026513303
+    }
+  ],
+  "missingness_top5": [
+    {
+      "column": "integer_feature_5",
+      "missing_count": 1784674568,
+      "missing_rate": 0.4080681055567735
+    },
+    {
+      "column": "integer_feature_11",
+      "missing_count": 1784674568,
+      "missing_rate": 0.4080681055567735
+    },
+    {
+      "column": "categorical_feature_23",
+      "missing_count": 1531137554,
+      "missing_rate": 0.3500965454490703
+    },
+    {
+      "column": "categorical_feature_16",
+      "missing_count": 1531137554,
+      "missing_rate": 0.3500965454490703
+    },
+    {
+      "column": "categorical_feature_14",
+      "missing_count": 1531137554,
+      "missing_rate": 0.3500965454490703
+    }
+  ],
+  "task_input_bytes_in_recorded_full_run_apps": 406842416693,
+  "io_scope": "Nine full-run Spark applications, including failed attempts. Baseline attempts are additional. Task reads include repeated scans and are not network billing bytes.",
+  "io_lower_bound": false,
+  "model_sample_rows": 4366393,
+  "model_sample_fraction": 0.001,
+  "test_metrics": [
+    {
+      "model": "constant_full_training_rate",
+      "split": "test",
+      "rows": 559293,
+      "clicks": 18393.0,
+      "log_loss": 0.14463588877483588,
+      "auc": 0.5
+    },
+    {
+      "model": "logistic_regression",
+      "split": "test",
+      "fit_seconds": 80.25632053400022,
+      "rows": 559293,
+      "clicks": 18393.0,
+      "log_loss": 0.13257831243245594,
+      "auc": 0.7320904130626671
+    },
+    {
+      "model": "logistic_regression_prior_ctr",
+      "split": "test",
+      "fit_seconds": 67.53784879200066,
+      "rows": 559293,
+      "clicks": 18393.0,
+      "log_loss": 0.13255061319846803,
+      "auc": 0.7325410761931394
+    }
+  ]
+}

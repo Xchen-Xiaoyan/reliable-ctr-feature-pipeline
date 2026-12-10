@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "daily_match": true,
+  "feature_mismatches": 0,
+  "impressions": 3784062,
+  "committed_batches": 4,
+  "scope": "development_shards",
+  "atlas_verified": true,
+  "atlas_query_seconds": 0.05577929993160069,
+  "atlas_feature_keys_verified": 71040,
+  "database": "ctr_final_dev",
+  "run_id": "94c2d8c8bcf782c13539",
+  "daily_documents": 4,
+  "feature_documents": 71040
+}

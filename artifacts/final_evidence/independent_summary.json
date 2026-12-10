@@ -1,0 +1,327 @@
+{
+  "complete_24_days": true,
+  "verified_days": 24,
+  "all_available_counts_match": true,
+  "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "file_count": 6027,
+  "impressions": 4373472329,
+  "clicks": 144639106,
+  "days": [
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-15"
+      ],
+      "file_count": 250,
+      "impressions": 195841983,
+      "clicks": 6286525,
+      "elapsed_seconds": 16.853944563999903,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-16"
+      ],
+      "file_count": 255,
+      "impressions": 199563535,
+      "clicks": 6373290,
+      "elapsed_seconds": 16.392554198000653,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-17"
+      ],
+      "file_count": 251,
+      "impressions": 196792019,
+      "clicks": 6249639,
+      "elapsed_seconds": 17.25603700100146,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-18"
+      ],
+      "file_count": 253,
+      "impressions": 181115208,
+      "clicks": 5804412,
+      "elapsed_seconds": 15.541783346001466,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-19"
+      ],
+      "file_count": 252,
+      "impressions": 152115810,
+      "clicks": 5242098,
+      "elapsed_seconds": 16.98563691400159,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-20"
+      ],
+      "file_count": 246,
+      "impressions": 172548507,
+      "clicks": 5840421,
+      "elapsed_seconds": 15.840238524999222,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-21"
+      ],
+      "file_count": 253,
+      "impressions": 204846845,
+      "clicks": 6482725,
+      "elapsed_seconds": 15.524348121000003,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-22"
+      ],
+      "file_count": 252,
+      "impressions": 200801003,
+      "clicks": 6655877,
+      "elapsed_seconds": 16.573950919999334,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-23"
+      ],
+      "file_count": 250,
+      "impressions": 193772492,
+      "clicks": 6388523,
+      "elapsed_seconds": 16.382897409999714,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-24"
+      ],
+      "file_count": 252,
+      "impressions": 198424372,
+      "clicks": 6572520,
+      "elapsed_seconds": 15.540535374000683,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-25"
+      ],
+      "file_count": 252,
+      "impressions": 185778055,
+      "clicks": 6126065,
+      "elapsed_seconds": 15.861026132999541,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-26"
+      ],
+      "file_count": 254,
+      "impressions": 153588700,
+      "clicks": 5403002,
+      "elapsed_seconds": 16.055764726001144,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-27"
+      ],
+      "file_count": 250,
+      "impressions": 169003364,
+      "clicks": 5810573,
+      "elapsed_seconds": 14.875547318000827,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-02-28"
+      ],
+      "file_count": 252,
+      "impressions": 194216520,
+      "clicks": 6266221,
+      "elapsed_seconds": 16.252467599999363,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-01"
+      ],
+      "file_count": 250,
+      "impressions": 194081279,
+      "clicks": 6301587,
+      "elapsed_seconds": 16.67173921200083,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-02"
+      ],
+      "file_count": 250,
+      "impressions": 187154596,
+      "clicks": 6108284,
+      "elapsed_seconds": 15.550870023000243,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-03"
+      ],
+      "file_count": 253,
+      "impressions": 177984934,
+      "clicks": 5969852,
+      "elapsed_seconds": 16.16104574400015,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-04"
+      ],
+      "file_count": 250,
+      "impressions": 163382602,
+      "clicks": 5447715,
+      "elapsed_seconds": 14.247604961999969,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-05"
+      ],
+      "file_count": 248,
+      "impressions": 142061091,
+      "clicks": 5016295,
+      "elapsed_seconds": 14.48662565199993,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-06"
+      ],
+      "file_count": 251,
+      "impressions": 156534237,
+      "clicks": 5485491,
+      "elapsed_seconds": 14.454731114999959,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-07"
+      ],
+      "file_count": 251,
+      "impressions": 193627464,
+      "clicks": 6309284,
+      "elapsed_seconds": 13.861135537001246,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-08"
+      ],
+      "file_count": 250,
+      "impressions": 192215183,
+      "clicks": 6292903,
+      "elapsed_seconds": 13.929749005001213,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-09"
+      ],
+      "file_count": 254,
+      "impressions": 189747893,
+      "clicks": 6222869,
+      "elapsed_seconds": 12.855600456001412,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    },
+    {
+      "engine": "DuckDB over PyArrow-decoded source label columns",
+      "scope": "complete_source_days",
+      "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+      "days": [
+        "2015-03-10"
+      ],
+      "file_count": 248,
+      "impressions": 178274637,
+      "clicks": 5982935,
+      "elapsed_seconds": 13.271246774000247,
+      "checks": "Every staged file, not a sample; no Spark-derived inputs"
+    }
+  ],
+  "engines": [
+    "Distributed Spark",
+    "Independent raw-label PyArrow + DuckDB SQL"
+  ]
+}

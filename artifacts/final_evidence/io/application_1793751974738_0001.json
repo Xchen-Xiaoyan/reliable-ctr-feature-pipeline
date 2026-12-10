@@ -1,0 +1,32 @@
+{
+  "task_attempts": 1321,
+  "input_bytes": 25365490395,
+  "input_records": 1582016663,
+  "shuffle_read_bytes": 812557,
+  "shuffle_write_bytes": 812557,
+  "executor_run_time_ms": 5596583,
+  "memory_spill_bytes": 0,
+  "disk_spill_bytes": 0,
+  "application_id": "application_1793751974738_0001",
+  "executor_ids": [
+    "1",
+    "10",
+    "11",
+    "12",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "stages": 20,
+  "application_end_seen": true,
+  "incomplete_log": false,
+  "metric_scope": "Completed application, all recorded task attempts",
+  "definition": "Sum over all task attempts, including retries; task-reported input bytes are not billed network traffic",
+  "job_id": "f7654fd2f20c4cc18800e5f98260c2ef",
+  "phase": "two-date optimized pilot"
+}

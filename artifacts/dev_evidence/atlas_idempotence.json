@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "method": "Replace one existing daily document twice using the deterministic key",
+  "before_daily_documents": 4,
+  "after_daily_documents": 4
+}

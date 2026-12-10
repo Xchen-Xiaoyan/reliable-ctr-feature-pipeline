@@ -1,0 +1,26 @@
+{
+  "task_attempts": 25851,
+  "input_bytes": 49087317550,
+  "input_records": 4374788870,
+  "shuffle_read_bytes": 8966006,
+  "shuffle_write_bytes": 8966006,
+  "executor_run_time_ms": 22783048,
+  "memory_spill_bytes": 0,
+  "disk_spill_bytes": 0,
+  "application_id": "application_1793784195993_0001",
+  "executor_ids": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "stages": 217,
+  "application_end_seen": true,
+  "incomplete_log": false,
+  "metric_scope": "Completed application, all recorded task attempts",
+  "definition": "Sum over all task attempts, including retries; task-reported input bytes are not billed network traffic",
+  "job_id": "1d8d1724e3d545329cf36102cdb3512b",
+  "phase": "all-24-date structured streaming replay (attempt 1)"
+}

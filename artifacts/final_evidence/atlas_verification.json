@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "run_id": "b9035f456d9277fe0449",
+  "database": "ctr_final_full",
+  "verified_days": 24,
+  "committed_batches": 24,
+  "impressions": 4373472329,
+  "clicks": 144639106,
+  "feature_keys_verified": 1736,
+  "daily_query_seconds": 0.030040695000003836,
+  "scope": "Committed distributed historical stream; credentials remain on local host"
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "impressions": 3784062,
+  "committed_batches": 4,
+  "resumed_input_rows": 0,
+  "test": "Restart with the same checkpoint after all input was committed; counts unchanged",
+  "limitation": "Mid-write failure injection not yet performed"
+}

@@ -1,0 +1,132 @@
+{
+  "repo_id": "criteo/CriteoClickLogs",
+  "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "day_count": 24,
+  "file_count": 6027,
+  "compressed_source_bytes": 275914326123,
+  "days": [
+    {
+      "day": "2015-02-15",
+      "file_count": 250,
+      "size_bytes": 12237485590
+    },
+    {
+      "day": "2015-02-16",
+      "file_count": 255,
+      "size_bytes": 12519957358
+    },
+    {
+      "day": "2015-02-17",
+      "file_count": 251,
+      "size_bytes": 12316123891
+    },
+    {
+      "day": "2015-02-18",
+      "file_count": 253,
+      "size_bytes": 11341292635
+    },
+    {
+      "day": "2015-02-19",
+      "file_count": 252,
+      "size_bytes": 9584008453
+    },
+    {
+      "day": "2015-02-20",
+      "file_count": 246,
+      "size_bytes": 10958377747
+    },
+    {
+      "day": "2015-02-21",
+      "file_count": 253,
+      "size_bytes": 12945013138
+    },
+    {
+      "day": "2015-02-22",
+      "file_count": 252,
+      "size_bytes": 12730129215
+    },
+    {
+      "day": "2015-02-23",
+      "file_count": 250,
+      "size_bytes": 12269629243
+    },
+    {
+      "day": "2015-02-24",
+      "file_count": 252,
+      "size_bytes": 12468469439
+    },
+    {
+      "day": "2015-02-25",
+      "file_count": 252,
+      "size_bytes": 11658123249
+    },
+    {
+      "day": "2015-02-26",
+      "file_count": 254,
+      "size_bytes": 9683542768
+    },
+    {
+      "day": "2015-02-27",
+      "file_count": 250,
+      "size_bytes": 10804940352
+    },
+    {
+      "day": "2015-02-28",
+      "file_count": 252,
+      "size_bytes": 12265879463
+    },
+    {
+      "day": "2015-03-01",
+      "file_count": 250,
+      "size_bytes": 12215699816
+    },
+    {
+      "day": "2015-03-02",
+      "file_count": 250,
+      "size_bytes": 11832379408
+    },
+    {
+      "day": "2015-03-03",
+      "file_count": 253,
+      "size_bytes": 11190883142
+    },
+    {
+      "day": "2015-03-04",
+      "file_count": 250,
+      "size_bytes": 10273955465
+    },
+    {
+      "day": "2015-03-05",
+      "file_count": 248,
+      "size_bytes": 8997048099
+    },
+    {
+      "day": "2015-03-06",
+      "file_count": 251,
+      "size_bytes": 10075471030
+    },
+    {
+      "day": "2015-03-07",
+      "file_count": 251,
+      "size_bytes": 12389189588
+    },
+    {
+      "day": "2015-03-08",
+      "file_count": 250,
+      "size_bytes": 12089307578
+    },
+    {
+      "day": "2015-03-09",
+      "file_count": 254,
+      "size_bytes": 11885807760
+    },
+    {
+      "day": "2015-03-10",
+      "file_count": 248,
+      "size_bytes": 11181611696
+    }
+  ],
+  "scope": "Metadata inventory only; not evidence that full data has been processed",
+  "license": "CC-BY-NC-SA-4.0",
+  "source": "https://huggingface.co/datasets/criteo/CriteoClickLogs"
+}

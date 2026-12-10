@@ -1,0 +1,11 @@
+{
+  "run_id": "b9035f456d9277fe0449",
+  "batch_run_id": "c50f3df08bbd73fe5505",
+  "features": [
+    "categorical_feature_6",
+    "categorical_feature_9",
+    "categorical_feature_13"
+  ],
+  "revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "ordering": "publish complete day, drain query, verify, then publish next day"
+}

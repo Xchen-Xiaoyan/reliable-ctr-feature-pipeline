@@ -1,0 +1,158 @@
+[
+  {
+    "column": "integer_feature_1",
+    "min": 1,
+    "max": 65535,
+    "mean": 35.89444652015235,
+    "approx_quantiles_01_50_95_99": [
+      1,
+      8,
+      99,
+      317
+    ]
+  },
+  {
+    "column": "integer_feature_2",
+    "min": 1,
+    "max": 8000,
+    "mean": 432.44572148854,
+    "approx_quantiles_01_50_95_99": [
+      1,
+      195,
+      1598,
+      3446
+    ]
+  },
+  {
+    "column": "integer_feature_3",
+    "min": 0,
+    "max": 3480,
+    "mean": 7.264537253391176,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      4,
+      25,
+      41
+    ]
+  },
+  {
+    "column": "integer_feature_4",
+    "min": 0,
+    "max": 244016,
+    "mean": 134.44366911199518,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      34,
+      490,
+      1635
+    ]
+  },
+  {
+    "column": "integer_feature_5",
+    "min": 1,
+    "max": 7804,
+    "mean": 21.682899667799138,
+    "approx_quantiles_01_50_95_99": [
+      1,
+      6,
+      82,
+      282
+    ]
+  },
+  {
+    "column": "integer_feature_6",
+    "min": 0,
+    "max": 1410,
+    "mean": 1.5649560207349973,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      0,
+      8,
+      26
+    ]
+  },
+  {
+    "column": "integer_feature_7",
+    "min": 0,
+    "max": 1196,
+    "mean": 0.15889217913884612,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "column": "integer_feature_8",
+    "min": -1,
+    "max": 21095,
+    "mean": 112.42705695625494,
+    "approx_quantiles_01_50_95_99": [
+      -1,
+      5,
+      554,
+      2235
+    ]
+  },
+  {
+    "column": "integer_feature_9",
+    "min": 0,
+    "max": 14019,
+    "mean": 9.885912281564098,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      5,
+      38,
+      48
+    ]
+  },
+  {
+    "column": "integer_feature_10",
+    "min": 0,
+    "max": 9,
+    "mean": 0.2793339982049044,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "column": "integer_feature_11",
+    "min": 1,
+    "max": 222,
+    "mean": 4.068386426670509,
+    "approx_quantiles_01_50_95_99": [
+      1,
+      2,
+      14,
+      35
+    ]
+  },
+  {
+    "column": "integer_feature_12",
+    "min": 0,
+    "max": 3034536,
+    "mean": 21586.442987470044,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      2941,
+      92904,
+      384482
+    ]
+  },
+  {
+    "column": "integer_feature_13",
+    "min": 0,
+    "max": 13076,
+    "mean": 9.233259772925862,
+    "approx_quantiles_01_50_95_99": [
+      0,
+      4,
+      32,
+      62
+    ]
+  }
+]

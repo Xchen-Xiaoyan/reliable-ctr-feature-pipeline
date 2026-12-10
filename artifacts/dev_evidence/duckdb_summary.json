@@ -1,0 +1,20 @@
+{
+  "engine": "DuckDB",
+  "engine_version": "2.0.0",
+  "scope": "development_shards",
+  "source_revision": "e11d69ae913b16cdd7387706a2133def0fdc6ced",
+  "days": [
+    "2015-02-15",
+    "2015-02-16",
+    "2015-02-17",
+    "2015-02-18"
+  ],
+  "file_count": 4,
+  "impressions": 3784062,
+  "clicks": 121069,
+  "sample_ctr": 0.0319944546363141,
+  "declared_compressed_input_bytes": 238236260,
+  "physical_bytes_scanned": null,
+  "elapsed_seconds": 6.231684661000003,
+  "warning": "Development shards are nonrandom. CTR is the released dataset rate, not production CTR."
+}

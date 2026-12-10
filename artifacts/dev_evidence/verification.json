@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "daily impressions",
+    "daily clicks",
+    "feature/day/value impressions and clicks"
+  ],
+  "engines": [
+    "DuckDB raw input",
+    "Spark raw input"
+  ],
+  "days": 4,
+  "feature_mismatches": 0,
+  "scope": "Exactly the files in the development/full manifest; not a full-source claim"
+}

@@ -1,0 +1,9 @@
+{
+  "tests": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 27.437,
+  "environment": "Ubuntu-24.04, Java 17, PySpark 3.5.7",
+  "spark_tests_enabled": true
+}
