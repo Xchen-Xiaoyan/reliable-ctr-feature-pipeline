@@ -10,6 +10,16 @@ The cloud pipeline processed every date in the pinned Criteo release, covering 6
 
 The 0.1% Bernoulli sample produced during the full-input scan contains 4,366,393 rows. A chronological 18/3/3-date split gives test AUC 0.73209 for logistic regression and 0.73254 with prior CTR features. The incremental gain is small. Released-data CTR and model probabilities reflect publisher sampling.
 
+## Exploratory data analysis
+
+The [illustrated EDA report](docs/final_report.md#eda-and-design-implications) covers data shape, daily traffic and CTR, missing values, numeric extremes, category concentration and distribution drift. Each finding explains its effect on feature construction, evaluation or monitoring. Counts and extrema use the full input; numeric quantiles use the disclosed 0.1% sample.
+
+![Daily traffic volume and click rate](docs/figures/daily_volume_ctr.png)
+
+![Numeric sample quantiles and full-input ranges](docs/figures/numeric_tails.png)
+
+The report contains three additional figures for missingness and category structure. Reproduce all five locally with `pip install -r requirements-eda.txt` and `python scripts/plot_eda.py`, using the included aggregate evidence.
+
 ## Architecture
 
 ```mermaid

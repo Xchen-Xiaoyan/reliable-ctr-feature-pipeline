@@ -26,13 +26,62 @@ Raw data lacks a dependable unique exposure ID. The pipeline preserves exposure 
 
 ## EDA and design implications
 
+### Data shape and profiling scope
+
+| Dimension | Observed scope |
+|---|---|
+| Impressions / clicks | 4,373,472,329 / 144,639,106 |
+| Source partitions / files | 24 consecutive dates / 6,027 Parquet files |
+| Row schema | Binary click label, 13 numeric and 26 anonymous categorical predictors |
+| Full-input profiling | Daily counts, all 39 missing counts, numeric extrema and C6/C9/C13 category counts |
+| Sample estimates | Numeric quantiles on 4,366,393 Bernoulli-sampled rows; Spark rank error 0.01 |
+
+The plots below use committed aggregate evidence, not synthetic or illustrative observations. Source tables and a reproduction command follow the figures.
+
+### Daily traffic and click rate
+
 Daily released-data CTR ranges from 3.1647% on February 21 to 3.5311% on March 5. Daily volume ranges from 142,061,091 to 204,846,845 impressions. A weighted preceding-seven-day rate captures the historical reference. Date variation motivates chronological validation and daily refreshes.
+
+![Daily impression volume and released-data CTR over all 24 dates](figures/daily_volume_ctr.png)
+
+The daily volume/CTR correlation is approximately -0.887. This descriptive association does not establish causation. **Design implication:** evaluate on later dates using the 18/3/3-date split, retain date lineage and compute weighted historical rates rather than randomly mixing dates.
+
+### Missing values and numeric extremes
 
 I5 and I11 each have 1,784,674,568 missing values, or 40.8068% of source rows. Their equal marginal rates do not establish row-level co-missingness. The largest daily completeness change for these fields is about 2.985 percentage points on March 9. Numeric I1 has a sampled median of 8, approximate sampled p95 of 95 and full-data maximum of 65,535. The model uses signed log1p and separate missing indicators. Quantiles use 4,366,393 sampled rows with Spark rank error 0.01. Full-data minima, maxima, missingness and counts use all input records.
 
+![Twelve highest full-input missing rates and daily missingness in I5 and I11](figures/missingness.png)
+
+**Design implication:** preserve missingness as explicit model indicators and monitor completeness by date. The chart shows the twelve highest missing rates; the [complete table](../artifacts/final_evidence/analytics/missingness.csv) covers all 39 predictors.
+
+![Numeric median and p95 sample estimates against full-input minimum and maximum for all thirteen fields](figures/numeric_tails.png)
+
+Across the 13 numeric fields, maxima extend far beyond typical sampled values. I12 reaches 35,081,696, compared with a sampled median of 2,884 and p95 of 79,064. I8 includes -1. These are recorded extremes, not established data errors. **Design implication:** signed log1p compresses the dynamic range while preserving sign; the pipeline retains valid rows rather than deleting them solely for large values. This quantile-and-range plot summarizes distribution shape; it is not a raw-value histogram or an estimate of the frequency of extremes.
+
+### Category concentration and click-rate associations
+
 The largest C6 value represents 86.9171% of impressions. The largest C9 and C13 values represent 46.7171% and 37.8224%. This concentration motivates weighted rates and minimum-volume filters when interpreting category associations. The C6 high-volume values have released-data CTRs of about 3.526% and 1.854%, demonstrating predictive association without exposing their business meaning.
 
+![Category traffic concentration and released-data CTR for high-volume C6 hashes](figures/category_structure.png)
+
+**Design implication:** smooth prior-date category CTRs to reduce instability for low-volume values. Anonymous hashes support statistical associations, but cannot establish which business segments caused those associations. The small incremental model gain is evaluated separately below.
+
+### Distribution change over time
+
 The largest adjacent-date distribution change occurs for C9 on March 10, with total variation distance 0.16037. The SQL computes half the sum of absolute changes in category shares. It explicitly fills missing date/key combinations with zero counts, so a disappearing category contributes to drift. This supports distribution monitoring alongside aggregate CTR monitoring.
+
+![Adjacent-date category distribution drift for C6, C9 and C13, with test dates shaded](figures/category_drift.png)
+
+**Design implication:** monitor category mix during evaluation and serving. The largest C9 shift falls within the held-out test dates; the plot alone does not attribute any model-performance change to that shift.
+
+### Reproduce the figures
+
+```bash
+pip install -r requirements-eda.txt
+python scripts/plot_eda.py
+```
+
+The renderer reads [daily counts](../artifacts/final_evidence/analytics/daily_drift.csv), [missingness](../artifacts/final_evidence/analytics/missingness.csv), [daily missingness](../artifacts/final_evidence/analytics/missingness_drift.csv), [numeric profiles](../artifacts/final_evidence/analytics/numeric_profile.csv), [category concentration](../artifacts/final_evidence/analytics/feature_concentration.csv), [pooled category CTR](../artifacts/final_evidence/analytics/pooled_feature_lift.csv) and [distribution drift](../artifacts/final_evidence/analytics/feature_distribution_drift.csv). Those compact results originate from the full-data Spark aggregates, except the numeric quantiles, whose sample scope is explicit above. No source impressions or cloud credentials are needed to regenerate these figures.
 
 ## Query evidence
 
