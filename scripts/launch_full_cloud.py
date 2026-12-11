@@ -1,4 +1,4 @@
-"""Submit bounded, resumable course work through the existing authorized SDK."""
+"""Submit bounded, resumable pipeline work through the existing authorized SDK."""
 import argparse
 import hashlib
 from datetime import datetime, timezone
@@ -28,7 +28,7 @@ for source in [out / "ctr_code.zip", Path("scripts/cloud_full_job.py"), Path("ar
 clusters = run_gcloud(["dataproc", "clusters", "list", "--region=us-central1", "--format=json"], json_result=True)
 existing = next((c for c in clusters if c["clusterName"] == args.cluster), None)
 if existing is None:
-    print("Creating trial-credit cluster: 8 vCPUs, 4-hour hard lifetime", flush=True)
+    print("Creating bounded cluster: 8 vCPUs, 4-hour hard lifetime", flush=True)
     created = create_full_cluster(args.cluster)
     write_json(out / "cluster_created.json", created)
 else:

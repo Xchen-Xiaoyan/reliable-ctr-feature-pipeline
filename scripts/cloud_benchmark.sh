@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Dedicated trial-credit benchmark, explicit resource names and maximum cluster lifetime.
+# Dedicated bounded-resource benchmark, explicit resource names and maximum cluster lifetime.
 set -euo pipefail
 project_id=adsp32030-a1-510619
 region=us-central1

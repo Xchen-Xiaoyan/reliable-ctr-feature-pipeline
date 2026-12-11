@@ -1,6 +1,6 @@
 # Reliable CTR feature pipelines
 
-Xiaoyan Chen, ADSP 32030 final project.
+Xiaoyan Chen.
 
 An ad ranking team needs historical click-through-rate features that it can reproduce before deciding which features deserve a future ranking experiment. Duplicate counts, partial updates and labels from the prediction date can distort that decision. This project measures reliability through cross-engine count agreement, strictly prior-date feature construction, committed serving batches and completed-checkpoint recovery.
 
@@ -29,7 +29,7 @@ flowchart LR
     ML --> UI
 ```
 
-Spark performs distributed full-input scans, replay and modelling. DuckDB independently verifies raw-label counts and runs analytical SQL over compact aggregates. Atlas serves documents by run, feature and cutoff date. These are the three course platforms. GCS and Dataproc run in Google Cloud, and Atlas is a managed cloud database. The publisher and authenticated demo UI run in Cloud Run. The December 4 cloud execution verified 24 dates and all 1,736 feature keys; live MQL and DuckDB agree on 24 daily rows and 55 historical values. See artifacts/final_evidence/cloud_serving/. Replay publishes historical files in date order.
+Spark performs distributed full-input scans, replay and modelling. DuckDB independently verifies raw-label counts and runs analytical SQL over compact aggregates. Atlas serves documents by run, feature and cutoff date. These platforms cover computation, independent verification and serving. GCS and Dataproc run in Google Cloud, and Atlas is a managed cloud database. The publisher and authenticated demo UI run in Cloud Run. The December 4 cloud execution verified 24 dates and all 1,736 feature keys; live MQL and DuckDB agree on 24 daily rows and 55 historical values. See artifacts/final_evidence/cloud_serving/. Replay publishes historical files in date order.
 
 ## Run the included results and demo
 
@@ -84,7 +84,7 @@ Counts use 64-bit integers. JSON serialization preserves null versus actual stri
 
 ## Full cloud reproduction
 
-This sequence creates temporary compute and requires the existing trial project, a private bucket, an authenticated official Cloud SDK and the source catalog. Review `ctr/gcp.py` for project/bucket names and the bounded eight-vCPU cluster configuration before using another account. Keep the account on its free trial as required by the course.
+This sequence creates temporary compute and requires a configured Google Cloud project, a private bucket, an authenticated official Cloud SDK and the source catalog. Review `ctr/gcp.py` for project/bucket names and the bounded eight-vCPU cluster configuration before using another account.
 
 ```bash
 python scripts/launch_full_cloud.py
@@ -101,7 +101,7 @@ python scripts/build_final_evidence.py
 
 The historical completed run uses fixed GCS output contracts. Its durable per-date and per-batch commits allow retries to reuse verified work. A fresh experimental run needs separate output prefixes or a fresh bucket. Changing data under an existing checkpoint identity is rejected. The Cloud Run controller used the project service identity through ADC. Source access tokens and Atlas credentials stayed in their private stores.
 
-Full-source scans precede the 0.1% Bernoulli sampling step. C6, C9 and C13 supply full-input historical aggregates. ML hashes all 26 categorical fields into 32,768 dimensions, adds signed-log numeric values and missing indicators, and compares a constant baseline with two LR variants. Fixed regularization 0.01 and 20 iterations avoid test-based tuning. Walk-forward history reveals each date only after prediction. The professor accepted sampled model evaluation after reviewing full-data pipeline evidence.
+Full-source scans precede the 0.1% Bernoulli sampling step. C6, C9 and C13 supply full-input historical aggregates. ML hashes all 26 categorical fields into 32,768 dimensions, adds signed-log numeric values and missing indicators, and compares a constant baseline with two LR variants. Fixed regularization 0.01 and 20 iterations avoid test-based tuning. Walk-forward history reveals each date only after prediction. Sampled model evaluation is separate from full-input aggregate verification.
 
 ## Checks and limitations
 
@@ -114,11 +114,11 @@ The included tests cover source transfer verification and bounded retries, Spark
 
 The checkpoint test restarts a completed replay. Crash-during-write stress and concurrent writers remain future work. MQL timing is a single-query observation. AUC uses 1,000 bins and has no uncertainty interval. Numeric quantiles and most categorical-cardinality estimates use the disclosed model sample. Anonymous fields limit business interpretation. An online experiment and production probability calibration would be needed before using the model operationally.
 
-## Evidence and cost
+## Evidence and resource use
 
 `docs/final_report.md` connects the business question to EDA, the model and reliability results. `AGENTS.md` and `skills/SKILL.md` document engineering controls and AI assistance.
 
-Nine full-run Spark applications report 406,842,416,693 task input bytes, including repeated scans and failed attempts. The unique compressed source volume is 275,914,326,123 bytes. Source ingress, server-side replay copies, task I/O and billed traffic measure different work. Completed cluster cleanup receipts are included under `artifacts/final_evidence/resources`. Source and replay storage remain in the private bucket. Settled billing still needs reconciliation.
+Nine full-run Spark applications report 406,842,416,693 task input bytes, including repeated scans and failed attempts. The unique compressed source volume is 275,914,326,123 bytes. Source ingress, server-side replay copies, task I/O and billed traffic measure different work. Completed cluster cleanup receipts are included under `artifacts/final_evidence/resources`. Source and replay storage remain in the private bucket.
 
 
 ## Sources and rights
@@ -128,9 +128,3 @@ The publisher describes anonymous count/categorical fields, chronological orderi
 - [Official Criteo dataset](https://huggingface.co/datasets/criteo/CriteoClickLogs)
 - [Criteo dataset description](https://ailab.criteo.com/download-criteo-1tb-click-logs-dataset/)
 - [Spark Structured Streaming](https://spark.apache.org/docs/3.5.7/structured-streaming-programming-guide.html)
-- [Canvas final submission](https://canvas.uchicago.edu/courses/73379/assignments/911690)
-
-
-## Billing report reviewed December 4
-
-The shared course billing account reports $14.80 usage for November 1–30, offset by $14.80 of credits/savings, yielding $0.00 net cost. The displayed remaining trial credit is $255.98. Cloud Storage accounts for $9.97, Compute Engine $3.49, Cloud Run $0.42 and networking $0.17. The same account includes other coursework, including Composer and Vertex AI. These account-level figures provide budget context. Individual CTR-run attribution remains unresolved. The account remains on the free trial. Evidence is recorded in artifacts/final_evidence/billing_summary.json.

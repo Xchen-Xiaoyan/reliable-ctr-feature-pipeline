@@ -1,6 +1,6 @@
 # Reliable historical CTR features for an ad ranking team
 
-Xiaoyan Chen, ADSP 32030. Results reviewed December 4, 2026.
+Xiaoyan Chen. Results reviewed December 4, 2026.
 
 ## Business question
 
@@ -18,7 +18,7 @@ The run pins revision `e11d69ae913b16cdd7387706a2133def0fdc6ced`. Its source cat
 
 Private GCS holds immutable source files, per-date batch commits, sampled model input, stream checkpoints and stream batch markers. Dataproc Spark scans the full date partitions and computes daily counts, feature counts, missingness and numeric extrema. Spark's full-input Observation precedes Bernoulli sampling. PyArrow decodes the raw label columns and DuckDB independently calculates counts for every input file. Structured Streaming consumes complete dates sequentially and compares its aggregates with batch output. A Cloud Run idempotent publisher sends committed stream records to managed MongoDB Atlas. The Streamlit demo issues live Atlas queries and compares results against DuckDB SQL.
 
-Spark, MongoDB Atlas and DuckDB each perform a distinct course-platform role. GCS and Dataproc execute the large-data processing in Google Cloud. Atlas runs as a managed cloud database. The publisher and authenticated demo interface run in Cloud Run. Execution ctr-final-serving-zznph succeeded on December 4, verifying all 24 dates and 1,736 feature keys from GCS committed stream records. Two live cloud UI queries also matched DuckDB on 24 daily rows and 55 historical values. Secret Manager supplies the URI and a temporary single-IP Atlas rule admits static VPC egress. README contains the architecture diagram and executable entry points.
+Spark, MongoDB Atlas and DuckDB each perform a distinct processing, serving or verification role. GCS and Dataproc execute the large-data processing in Google Cloud. Atlas runs as a managed cloud database. The publisher and authenticated demo interface run in Cloud Run. Execution ctr-final-serving-zznph succeeded on December 4, verifying all 24 dates and 1,736 feature keys from GCS committed stream records. Two live cloud UI queries also matched DuckDB on 24 daily rows and 55 historical values. Secret Manager supplies the URI and a temporary single-IP Atlas rule admits static VPC egress. README contains the architecture diagram and executable entry points.
 
 Daily aggregates have source-date grain. Feature aggregates have date, feature name and JSON-encoded value grain. Serving adds run and batch identity. Counts use 64-bit integers. Daily documents store `day`, `impressions`, `clicks`, `_id`, `run_id`, `batch_id` and scope. Feature documents add `feature` and `value_key`. `_id` is a deterministic SHA-256 over the run, batch and aggregate key. The separate `committed_batches` collection exposes a batch after both aggregate collections finish. Run/date and run/feature/date/value indexes support cutoff lookups.
 
@@ -38,7 +38,7 @@ The largest adjacent-date distribution change occurs for C9 on March 10, with to
 
 Six SQL files implement weighted rolling CTR, strict historical lookup, feature-distribution drift, concentration, missingness drift and pooled category lift. They use joins, grouping, lag, ranking and cumulative or preceding windows. Two MQL pipeline files implement committed-run daily totals and a cutoff feature lookup. Each query has recorded output under `artifacts/final_evidence`.
 
-For the live comparison on December 4, Atlas and DuckDB agree on all 24 daily rows. A C9 lookup through March 7 returns 55 qualifying values, with exact impression and click counts agreeing in MQL and SQL. Recorded query times were approximately 0.026 and 0.030 seconds respectively. These observations cover single queries over compact aggregates. The UI executes fresh comparisons during the demo.
+For the live comparison on December 4, Atlas and DuckDB agree on all 24 daily rows. A C9 lookup through March 7 returns 55 qualifying values, with exact impression and click counts agreeing in MQL and SQL. Recorded query times were approximately 0.026 and 0.030 seconds respectively. These observations cover single queries over compact aggregates. The UI supports daily-total and historical-feature queries with MQL-to-SQL comparisons.
 
 The independent raw-label check supplies a separate correctness boundary. Analytical SQL over Spark aggregates supports analysis, while PyArrow plus DuckDB counts over each original file independently verify source totals.
 
@@ -52,7 +52,7 @@ The recorded run retained failed attempts. A connection reset interrupted ingres
 
 ## Model study
 
-The full scan generates a Bernoulli sample with probability 0.001 and seed 32030. It contains 4,366,393 rows spanning all 24 dates. Training uses the first 18 dates and 3,315,449 rows, validation the next 3 dates and 491,651 rows, and testing the final 3 dates and 559,293 rows. The professor accepted this evaluation scope after reviewing full-data pipeline evidence.
+The full scan generates a Bernoulli sample with probability 0.001 and seed 32030. It contains 4,366,393 rows spanning all 24 dates. Training uses the first 18 dates and 3,315,449 rows, validation the next 3 dates and 491,651 rows, and testing the final 3 dates and 559,293 rows. Full-input aggregates and independent source-count checks retain the complete dataset scope.
 
 The model hashes all 26 categorical fields into 32,768 dimensions and uses signed-log numeric values plus missing indicators. The historical variant adds three smoothed prior-date CTR features. Smoothing uses alpha 50 with a prior global rate, and a fixed 0.03 cold-start prior. At each evaluation date, history can include preceding evaluation dates whose labels have already been revealed. Model coefficients stay fitted on training dates. LR uses fixed regularization 0.01 and 20 iterations.
 
@@ -64,22 +64,16 @@ The model hashes all 26 categorical fields into 32,768 dimensions and uses signe
 
 The LR models improve ranking and log loss against the constant reference. Historical CTR adds approximately 0.000451 test AUC and reduces test log loss by about 0.0000277. This incremental gain is small. AUC uses the Spark evaluator with 1,000 bins. Confidence intervals and online outcomes are unavailable. The defensible decision is further evaluation of historical features before production deployment.
 
-## Performance, resource use and cost status
+## Performance and resource use
 
 The bounded cluster uses an N2 high-memory two-vCPU master and three N2 standard two-vCPU workers, for eight total vCPUs. Six executor IDs execute tasks. Six-date job chunks preserve completed-date markers. Cluster generations have a four-hour maximum age and a 20-minute idle timeout. The successful remote controller execution lasts about five hours nineteen minutes, including cluster creation, source staging, checks and later phases.
 
 Nine full-run Spark applications record 406,842,416,693 task input bytes, including repeated scans and failed attempts. The initial full-day baseline adds 15,129,042,220 reported input bytes and earlier debugging resource use. The optimized first-day scan takes 543.32 seconds. The earlier 1,678.05-second baseline performs additional full-input approximate EDA, so their runtime difference does not establish a controlled same-query speedup.
 
-Cluster cleanup evidence records removal of owned compute. Raw source and replay copies remain in GCS and continue consuming storage. A November 5 metadata audit measured about 552.76 GB in the dedicated bucket. Current settled billing needs reconciliation and should include debugging attempts, Cloud Run controller execution, object operations and storage retention. Storage, request and network charges are separate pricing components. [Google Cloud Storage pricing](https://cloud.google.com/storage/pricing).
+Cluster cleanup evidence records removal of the owned Dataproc clusters. Raw source and replay copies were retained in GCS. The authenticated Cloud Run demo and its serving network were retained separately; cluster cleanup does not establish that every cloud resource was removed.
 
 ## Conclusions
 
 The pipeline meets its tested engineering conditions across the complete source release. It supplies prior-date aggregate features, reproducible count checks, ordered historical updates and verified Atlas query results. The ranking team can use this foundation to reproduce feature experiments and detect traffic or completeness changes.
 
 The measured model benefit from the selected historical CTR features is limited. Additional history features, confidence intervals and an online experiment would help the team decide whether the incremental complexity is justified. Anonymous fields, class-dependent sampling and the absence of online outcomes constrain the business interpretation.
-
-
-
-## Billing report reviewed December 4
-
-The shared course billing account reports $14.80 usage for November 1–30, offset by $14.80 of credits/savings, yielding $0.00 net cost. The displayed remaining trial credit is $255.98. Cloud Storage accounts for $9.97, Compute Engine $3.49, Cloud Run $0.42 and networking $0.17. The same account includes other coursework, including Composer and Vertex AI. These account-level figures provide budget context. Individual CTR-run attribution remains unresolved. The account remains on the free trial. Evidence is recorded in artifacts/final_evidence/billing_summary.json.

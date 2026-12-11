@@ -1,9 +1,9 @@
 ---
-name: ctr-final-project
+name: ctr-feature-pipeline
 description: Project-specific workflow for reliable historical CTR feature generation and evidence review.
 ---
 
-# CTR final project workflow
+# CTR feature pipeline workflow
 
 This file documents the engineering workflow on December 4, 2026. It complements AGENTS.md. The source scripts implement the data pipeline.
 

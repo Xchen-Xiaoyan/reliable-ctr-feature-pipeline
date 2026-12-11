@@ -21,7 +21,7 @@ artifacts/*
 .chart-data-*/
 deliverables/*.zip
 
-# Local course reporting materials are excluded from the code repository.
+# Local reporting materials are excluded from the code repository.
 deliverables/
 *.ppt
 *.pptx
@@ -40,3 +40,7 @@ artifacts/final_evidence/demo/
 
 # Local diagnostic helper
 scripts/inspect_driver_threads.py
+
+# Local billing records are excluded from the public release.
+artifacts/final_evidence/billing_summary.json
+scripts/write_cloud_report.py

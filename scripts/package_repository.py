@@ -1,4 +1,4 @@
-"""Export the staged repository file selection, excluding local course materials."""
+"""Export the staged repository file selection, excluding local reporting materials."""
 import hashlib
 import json
 from pathlib import Path

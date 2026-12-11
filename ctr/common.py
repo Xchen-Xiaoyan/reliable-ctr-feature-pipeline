@@ -57,6 +57,6 @@ def mongo_database():
         raise RuntimeError("Set CTR_MONGODB_URI privately; never put credentials in arguments or files in the repo")
     name = os.environ.get("CTR_MONGODB_DATABASE", "ctr_final_dev")
     if not name.startswith("ctr_final_"):
-        raise ValueError("Use a dedicated ctr_final_* database, not an earlier assignment database")
+        raise ValueError("Use a dedicated ctr_final_* database, not an unrelated database")
     client = MongoClient(uri, serverSelectionTimeoutMS=15000)
     return client[name]

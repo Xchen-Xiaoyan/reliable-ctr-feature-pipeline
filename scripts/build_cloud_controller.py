@@ -18,7 +18,7 @@ for source in paths:
     shutil.copyfile(source, target)
 for name in ("Dockerfile", "controller-requirements.txt"):
     shutil.copyfile(Path("cloud_controller") / name, destination / name)
-# No env files, SDK credential stores, A4 files, course documents or raw data.
+# No env files, SDK credential stores, unrelated documents or raw data.
 expected = {p.as_posix() for p in paths} | {"Dockerfile", "controller-requirements.txt"}
 actual = {p.relative_to(destination).as_posix() for p in destination.rglob("*") if p.is_file()}
 if actual != expected:

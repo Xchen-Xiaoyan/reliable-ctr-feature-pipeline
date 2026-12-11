@@ -25,7 +25,7 @@ def gcloud_binary():
         return candidate
     candidate = Path.home() / ".local/share/ctr-tools/google-cloud-sdk/bin/gcloud"
     if not candidate.is_file():
-        raise RuntimeError("Install the official Google Cloud CLI and log in to the course account")
+        raise RuntimeError("Install the official Google Cloud CLI and log in to the configured account")
     return str(candidate)
 
 
@@ -50,7 +50,7 @@ class GcloudCredentials(Credentials):
             result = subprocess.run([gcloud_binary(), "auth", "print-access-token", *account_args,
                                      "--quiet"], capture_output=True, text=True, timeout=90)
             if result.returncode or not result.stdout.strip():
-                raise RuntimeError("Cloud SDK token refresh failed; check the existing course login")
+                raise RuntimeError("Cloud SDK token refresh failed; check the existing account login")
             self.token = result.stdout.strip()
             self.expiry = datetime.now(timezone.utc).replace(tzinfo=None) + timedelta(minutes=40)
 

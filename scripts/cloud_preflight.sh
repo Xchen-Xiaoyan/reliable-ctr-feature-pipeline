@@ -9,4 +9,4 @@ gcloud dataproc clusters list --project="$project_id" --region="$region" --forma
 gcloud storage buckets list --project="$project_id" --format=json > artifacts/cloud/buckets.json
 gcloud compute regions describe "$region" --project="$project_id" --format='json(quotas)' > artifacts/cloud/region_quotas.json
 gcloud services list --enabled --project="$project_id" --format='value(config.name)' > artifacts/cloud/enabled_services.txt
-printf 'Preflight saved under artifacts/cloud. Check trial credits in Cloud Console before resource creation.\n'
+printf 'Preflight saved under artifacts/cloud. Review resource limits and budget in Cloud Console before resource creation.\n'
